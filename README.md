@@ -52,6 +52,11 @@ workspace) where your team builds lists, campaigns and templates.
 - A/B variants, visit and conversion statistics
 - Password-protected pages, custom code and a public URL per page
 
+### Webhooks
+- Outgoing webhooks for subscriber, campaign, bounce, complaint, open, click and automation events
+- Signed payloads (HMAC) with retries and a delivery log you can inspect and replay
+- An automation action that calls a webhook
+
 ### Admin panel
 - Single company: one operator team and one customer workspace
 - Users, user groups and roles with a permission matrix; locked system roles
@@ -132,6 +137,7 @@ By default `MAIL_MAILER=log`, so no email leaves the machine until you add a del
 | Design decisions | [docs/DECISIONS.md](docs/DECISIONS.md) |
 | Manual test guide, screen by screen | [docs/TESTING-GUIDE.md](docs/TESTING-GUIDE.md) |
 | Requirements and tech stack | [docs/requirements.md](docs/requirements.md), [docs/tech-stack.md](docs/tech-stack.md) |
+| Webhooks | [docs/webhooks.md](docs/webhooks.md) |
 | Search | [docs/search.md](docs/search.md) |
 | Upload guard | [docs/upload-guard.md](docs/upload-guard.md) |
 | Performance indexes | [docs/performance-indexes.md](docs/performance-indexes.md) |

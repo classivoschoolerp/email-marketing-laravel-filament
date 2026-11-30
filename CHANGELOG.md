@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.4.0
+
+- Webhooks: signed outgoing event webhooks with retries, a delivery log and an automation action.
+
 ## v1.3.0
 
 - Landing pages: GrapesJS editor, templates, revisions, A/B variants, visit and conversion statistics.
