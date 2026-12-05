@@ -1,0 +1,12 @@
+{
+    "name": "@emp/api-sdk",
+    "version": "1.0.0",
+    "description": "Official JavaScript/Node client for the API v1 — GENERATED from the OpenAPI document. NOT PUBLISHED to npm.",
+    "private": true,
+    "main": "index.js",
+    "engines": {
+        "node": ">=18"
+    },
+    "dependencies": {},
+    "license": "UNLICENSED"
+}

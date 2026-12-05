@@ -1,0 +1,14 @@
+# GENERATED FILE — do not edit by hand. Re-generate with: php artisan emp:sdk-generate python
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "emp-api-sdk"
+version = "1.0.0"
+description = "Official Python client for the API v1 — GENERATED from the OpenAPI document. NOT PUBLISHED to PyPI."
+requires-python = ">=3.8"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["emp_sdk*"]

@@ -57,6 +57,12 @@ workspace) where your team builds lists, campaigns and templates.
 - Signed payloads (HMAC) with retries and a delivery log you can inspect and replay
 - An automation action that calls a webhook
 
+### REST API and SDKs
+- REST API v1 with API keys, scopes, IP allowlists, rate limits and signed requests
+- Endpoints for lists, subscribers, fields, segments, campaigns, templates, delivery servers, suppression, automations and events
+- OpenAPI 3.1 document, an in-app API docs page with code samples, and an API request log
+- Generated PHP, JavaScript and Python client libraries in sdks/
+
 ### Admin panel
 - Single company: one operator team and one customer workspace
 - Users, user groups and roles with a permission matrix; locked system roles

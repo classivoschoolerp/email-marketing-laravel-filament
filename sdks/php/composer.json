@@ -1,0 +1,17 @@
+{
+    "name": "emp/api-sdk",
+    "description": "Official PHP client for the API v1 — GENERATED from the OpenAPI document. NOT PUBLISHED to Packagist.",
+    "type": "library",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1"
+    },
+    "suggest": {
+        "ext-curl": "Needed unless you supply your own transport callable."
+    },
+    "autoload": {
+        "psr-4": {
+            "Emp\\Sdk\\": "src/"
+        }
+    }
+}

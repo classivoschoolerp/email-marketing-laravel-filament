@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5.0
+
+- REST API v1 with API keys, scopes and request logs, an OpenAPI document, API docs page and PHP/JS/Python SDKs.
+
 ## v1.4.0
 
 - Webhooks: signed outgoing event webhooks with retries, a delivery log and an automation action.
