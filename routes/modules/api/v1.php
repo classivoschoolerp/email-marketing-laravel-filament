@@ -12,6 +12,7 @@ use App\Http\Controllers\Api\V1\ListFieldsController;
 use App\Http\Controllers\Api\V1\ListsController;
 use App\Http\Controllers\Api\V1\OpenApiController;
 use App\Http\Controllers\Api\V1\SegmentsController;
+use App\Http\Controllers\Api\V1\SmsController;
 use App\Http\Controllers\Api\V1\SubscribersController;
 use App\Http\Controllers\Api\V1\SuppressionListsController;
 use App\Http\Controllers\Api\V1\TemplatesController;
@@ -147,6 +148,10 @@ Route::middleware($chain)->prefix('v1')->name('api.v1.')->group(function (): voi
     Route::get('suppression-lists', [SuppressionListsController::class, 'index'])->name('suppression-lists.index');
     Route::post('suppression-lists', [SuppressionListsController::class, 'store'])->name('suppression-lists.store');
     Route::post('suppression-lists/{uid}/emails', [SuppressionListsController::class, 'addEmails'])->name('suppression-lists.emails');
+
+    // Transactional SMS (WP-32 — §2.10 F-2.10-008).
+    Route::post('sms/send', [SmsController::class, 'send'])->name('sms.send');
+    Route::get('sms/{id}', [SmsController::class, 'show'])->name('sms.show');
 
     // Geo (F-Endpoints-to-impleme-023)
     Route::get('countries', [CountriesController::class, 'countries'])->name('countries');

@@ -1,7 +1,7 @@
 # JavaScript / Node SDK — Laravel API v1
 
 > **NOT PUBLISHED to npm.** This library is GENERATED from the OpenAPI
-> document at version 1.0.0 (12 resources, 57 operations) by
+> document at version 1.0.0 (13 resources, 59 operations) by
 > `php artisan emp:sdk-generate`. There is no published package and no release
 > channel — install it from this directory. Do not hand-edit the generated files:
 > re-run the generator instead, or the SDK will drift from the API it describes.
@@ -93,6 +93,7 @@ and every collection operation has an `…All()` sibling.
 | `client.segments` | `src/resources/segments.js` | 5 |
 | `client.campaigns` | `src/resources/campaigns.js` | 12 |
 | `client.templates` | `src/resources/templates.js` | 5 |
+| `client.sms` | `src/resources/sms.js` | 2 |
 | `client.deliveryServers` | `src/resources/delivery_servers.js` | 5 |
 | `client.automations` | `src/resources/automations.js` | 1 |
 | `client.events` | `src/resources/events.js` | 1 |

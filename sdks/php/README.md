@@ -1,7 +1,7 @@
 # PHP SDK — Laravel API v1
 
 > **NOT PUBLISHED to Packagist.** This library is GENERATED from the OpenAPI
-> document at version 1.0.0 (12 resources, 57 operations) by
+> document at version 1.0.0 (13 resources, 59 operations) by
 > `php artisan emp:sdk-generate`. There is no published package and no release
 > channel — install it from this directory. Do not hand-edit the generated files:
 > re-run the generator instead, or the SDK will drift from the API it describes.
@@ -106,6 +106,7 @@ sibling that does the same thing for that endpoint.
 | `$client->segments()` | `Emp\Sdk\Resources\Segments` | 5 |
 | `$client->campaigns()` | `Emp\Sdk\Resources\Campaigns` | 12 |
 | `$client->templates()` | `Emp\Sdk\Resources\Templates` | 5 |
+| `$client->sms()` | `Emp\Sdk\Resources\Sms` | 2 |
 | `$client->deliveryServers()` | `Emp\Sdk\Resources\DeliveryServers` | 5 |
 | `$client->automations()` | `Emp\Sdk\Resources\Automations` | 1 |
 | `$client->events()` | `Emp\Sdk\Resources\Events` | 1 |

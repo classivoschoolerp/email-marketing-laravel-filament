@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.6.0
+
+- SMS: campaigns through pluggable gateways, opt-outs, short links, logs, transactional SMS API and an automation action.
+
 ## v1.5.0
 
 - REST API v1 with API keys, scopes and request logs, an OpenAPI document, API docs page and PHP/JS/Python SDKs.

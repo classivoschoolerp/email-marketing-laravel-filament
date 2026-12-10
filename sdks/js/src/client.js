@@ -16,6 +16,7 @@ const Fields = require('./resources/fields');
 const Segments = require('./resources/segments');
 const Campaigns = require('./resources/campaigns');
 const Templates = require('./resources/templates');
+const Sms = require('./resources/sms');
 const DeliveryServers = require('./resources/delivery_servers');
 const Automations = require('./resources/automations');
 const Events = require('./resources/events');
@@ -63,6 +64,7 @@ class Client {
         this.segments = new Segments(this);
         this.campaigns = new Campaigns(this);
         this.templates = new Templates(this);
+        this.sms = new Sms(this);
         this.deliveryServers = new DeliveryServers(this);
         this.automations = new Automations(this);
         this.events = new Events(this);

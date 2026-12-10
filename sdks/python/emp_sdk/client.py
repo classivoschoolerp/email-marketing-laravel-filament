@@ -19,6 +19,7 @@ from .resources.fields import Fields
 from .resources.segments import Segments
 from .resources.campaigns import Campaigns
 from .resources.templates import Templates
+from .resources.sms import Sms
 from .resources.delivery_servers import DeliveryServers
 from .resources.automations import Automations
 from .resources.events import Events
@@ -73,6 +74,7 @@ class Client:
         self.segments = Segments(self)
         self.campaigns = Campaigns(self)
         self.templates = Templates(self)
+        self.sms = Sms(self)
         self.deliveryServers = DeliveryServers(self)
         self.automations = Automations(self)
         self.events = Events(self)

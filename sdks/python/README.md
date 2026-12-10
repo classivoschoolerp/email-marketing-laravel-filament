@@ -1,7 +1,7 @@
 # Python SDK — Laravel API v1
 
 > **NOT PUBLISHED to PyPI.** This library is GENERATED from the OpenAPI
-> document at version 1.0.0 (12 resources, 57 operations) by
+> document at version 1.0.0 (13 resources, 59 operations) by
 > `php artisan emp:sdk-generate`. There is no published package and no release
 > channel — install it from this directory. Do not hand-edit the generated files:
 > re-run the generator instead, or the SDK will drift from the API it describes.
@@ -93,6 +93,7 @@ and every collection operation has a `…_all()` sibling.
 | `client.segments` | `emp_sdk/resources/segments.py` | 5 |
 | `client.campaigns` | `emp_sdk/resources/campaigns.py` | 12 |
 | `client.templates` | `emp_sdk/resources/templates.py` | 5 |
+| `client.sms` | `emp_sdk/resources/sms.py` | 2 |
 | `client.deliveryServers` | `emp_sdk/resources/delivery_servers.py` | 5 |
 | `client.automations` | `emp_sdk/resources/automations.py` | 1 |
 | `client.events` | `emp_sdk/resources/events.py` | 1 |

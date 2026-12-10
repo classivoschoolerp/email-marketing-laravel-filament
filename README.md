@@ -63,6 +63,11 @@ workspace) where your team builds lists, campaigns and templates.
 - OpenAPI 3.1 document, an in-app API docs page with code samples, and an API request log
 - Generated PHP, JavaScript and Python client libraries in sdks/
 
+### SMS
+- SMS campaigns to list subscribers through pluggable SMS gateways (Twilio and others)
+- Opt-out handling, short links with click tracking and a per-message log
+- Transactional SMS through the API and an SMS action in automations
+
 ### Admin panel
 - Single company: one operator team and one customer workspace
 - Users, user groups and roles with a permission matrix; locked system roles
@@ -144,6 +149,7 @@ By default `MAIL_MAILER=log`, so no email leaves the machine until you add a del
 | Manual test guide, screen by screen | [docs/TESTING-GUIDE.md](docs/TESTING-GUIDE.md) |
 | Requirements and tech stack | [docs/requirements.md](docs/requirements.md), [docs/tech-stack.md](docs/tech-stack.md) |
 | Webhooks | [docs/webhooks.md](docs/webhooks.md) |
+| SMS | [docs/sms.md](docs/sms.md) |
 | Search | [docs/search.md](docs/search.md) |
 | Upload guard | [docs/upload-guard.md](docs/upload-guard.md) |
 | Performance indexes | [docs/performance-indexes.md](docs/performance-indexes.md) |

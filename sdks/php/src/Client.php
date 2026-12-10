@@ -277,6 +277,12 @@ final class Client
         return $this->resources['templates'] ??= new Resources\Templates($this);
     }
 
+    /** SMS — Transactional SMS. */
+    public function sms(): Resources\Sms
+    {
+        return $this->resources['sms'] ??= new Resources\Sms($this);
+    }
+
     /** Delivery servers — Sending (delivery) servers. Secrets are write-only. */
     public function deliveryServers(): Resources\DeliveryServers
     {
